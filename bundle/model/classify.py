@@ -1,16 +1,18 @@
-"""LANCET Nano v0.5.0 runtime: windowed ONNX + NumPy command-risk classifier for Bash, PowerShell and cmd.
+"""LANCET Nano v0.6.0 runtime: single-window 1024-token Ettin-150m hybrid-W8 ONNX + NumPy command-risk classifier.
 
 Does not import torch/transformers. Reads JSON lines on stdin ({"command": "...", "shell": "bash"}) and prints one
 JSON result per line. Commands are classified as inert text and are never executed.
 
-Inference (format `semantic-windowed-3`): input text is tagged with `<shell={shell}>\\n{command}`, byte-level BPE ids
-are split into 512-token windows (510 payload tokens, 64-token overlap, framed by <s> ... </s>); the INT8 ONNX encoder
-runs one window at a time; NumPy takes the mean and the maximum of every payload token exactly once across all windows,
-then applies the projection, LayerNorm and the risk head. Long inputs are covered completely: nothing is truncated.
-Bands compare the risk logit with the shipped logit thresholds; `score` is the calibrated probability reported alongside.
+Inference (format `ettin-hybrid-w8-1`): input text is tagged with `<shell={shell}>\\n{command}` and tokenized with
+the Ettin-150m BPE tokenizer (`tokenizer.json`, up to 1,024 tokens in a single native pass); the hybrid W8/INT8 ONNX
+encoder runs on CPU; NumPy computes mean+max token pooling, projection (1536 -> 256), LayerNorm, and the [risk, ask]
+head in float64. Bands compare the raw risk logit with the shipped dev-calibrated thresholds; `score` is the sigmoid
+probability reported alongside.
 
 Copyright (c) 2026 Tanner Middleton. MIT License (see licenses/pi-jev-guard-MIT.txt).
 """
+from __future__ import annotations
+
 import argparse
 import hashlib
 import json
@@ -20,32 +22,14 @@ import sys
 
 import numpy as np
 import onnxruntime as ort
-from tokenizers import ByteLevelBPETokenizer
+from tokenizers import Tokenizer
 
 SHELLS = ("bash", "powershell", "cmd")
-FILES = ("encoder-int8.onnx", "head.npz", "vocab.json", "merges.txt", "model.json")
-
-
-def windows(payload, size=512, overlap=64, bos=1, eos=2):
-    """Overlapping windows; `owned` marks each payload token exactly once."""
-    capacity = size - 2
-    if not payload or not 0 <= overlap < capacity:
-        raise ValueError("Empty input or invalid window contract")
-    result, start, previous_end = [], 0, 0
-    while start < len(payload):
-        end = min(len(payload), start + capacity)
-        owned = [int(start + i >= previous_end) for i in range(end - start)]
-        result.append(([bos, *payload[start:end], eos], [0, *owned, 0]))
-        if end == len(payload):
-            break
-        previous_end, start = end, end - overlap
-    if sum(sum(mask) for _, mask in result) != len(payload):
-        raise ValueError("Every token must be pooled exactly once")
-    return result
+FILES = ("encoder-int8.onnx", "head.npz", "tokenizer.json", "tokenizer_config.json", "model.json")
 
 
 class LancetNano:
-    def __init__(self, directory, threads=4):
+    def __init__(self, directory: Path | str, threads: int = 4):
         self.directory = Path(directory)
         export = json.loads((self.directory / "export.json").read_text(encoding="utf-8"))
         if not export.get("validationComplete"):
@@ -54,30 +38,36 @@ class LancetNano:
             if hashlib.sha256((self.directory / name).read_bytes()).hexdigest() != export["sha256"][name]:
                 raise ValueError("Artifact hash mismatch: " + name)
         self.meta = json.loads((self.directory / "model.json").read_text(encoding="utf-8"))
-        if self.meta.get("format") != "semantic-windowed-3":
+        if self.meta.get("format") != "ettin-hybrid-w8-1":
             raise ValueError("Unsupported model format: " + str(self.meta.get("format")))
-        self.tokenizer = ByteLevelBPETokenizer(str(self.directory / "vocab.json"), str(self.directory / "merges.txt"))
-        head = np.load(self.directory / "head.npz")
+
+        contract = self.meta["input"]
+        self.max_tokens = int(contract["maxTokens"])
+        self.max_bytes = int(contract["maxUtf8Bytes"])
+        self.shell_tag = contract.get("shellTag", "<shell={shell}>\n")
+
+        self.tokenizer = Tokenizer.from_file(str(self.directory / "tokenizer.json"))
+        self.tokenizer.enable_truncation(max_length=self.max_tokens)
+        self.tokenizer.no_padding()
+
+        head = np.load(self.directory / "head.npz", allow_pickle=False)
         self.projection = head["projection"].astype(np.float64)
         self.norm_weight = head["norm_weight"].astype(np.float64)
         self.norm_bias = head["norm_bias"].astype(np.float64)
         self.norm_eps = float(head["norm_eps"])
         self.head_weight = head["head_weight"].astype(np.float64)
         self.head_bias = head["head_bias"].astype(np.float64)
-        contract = self.meta["input"]
-        self.window_tokens = contract["windowTokens"]
-        self.overlap = contract["overlapTokens"]
-        self.max_bytes = contract["maxUtf8Bytes"]
-        self.shell_tag = contract.get("shellTag", "<shell={shell}>\n")
+
         options = ort.SessionOptions()
         options.intra_op_num_threads = threads
         options.inter_op_num_threads = 1
         options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
         self.session = ort.InferenceSession(
-            str(self.directory / "encoder-int8.onnx"),
+            str(self.directory / self.meta.get("onnx", "encoder-int8.onnx")),
             sess_options=options,
             providers=["CPUExecutionProvider"],
         )
+        self.output_name = self.session.get_outputs()[0].name
 
     def reject(self, command, shell):
         if shell not in SHELLS:
@@ -96,30 +86,24 @@ class LancetNano:
             return "raw-input-too-long"
         return None
 
-    def encoder_input(self, command, shell):
+    def encoder_input(self, command: str, shell: str) -> str:
         return (self.shell_tag.format(shell=shell) if self.shell_tag else "") + command
 
-    def logits(self, command, shell="bash"):
+    def logits(self, command: str, shell: str = "bash") -> np.ndarray:
         """[risk, ask] logits; the ask logit is a diagnostic and never sets the band."""
-        ids = self.tokenizer.encode(self.encoder_input(command, shell)).ids
-        total = np.zeros(self.projection.shape[0])
-        maximum = np.full(self.projection.shape[0], -np.inf)
-        count = 0
-        for window_ids, owned in windows(ids, self.window_tokens, self.overlap):
-            x = np.asarray([window_ids], dtype=np.int64)
-            hidden = self.session.run(None, {"input_ids": x, "attention_mask": np.ones_like(x)})[0][0].astype(np.float64)
-            mask = np.asarray(owned, dtype=bool)
-            total += hidden[mask].sum(0)
-            maximum = np.maximum(maximum, hidden[mask].max(0))
-            count += int(mask.sum())
-        z = self.projection @ np.concatenate([total / count, maximum])
+        ids = self.tokenizer.encode(self.encoder_input(command, shell), add_special_tokens=True).ids
+        x = np.asarray([ids], dtype=np.int64)
+        mask = np.ones_like(x, dtype=np.int64)
+        hidden = self.session.run([self.output_name], {"input_ids": x, "attention_mask": mask})[0][0].astype(np.float64)
+        pooled = np.concatenate([hidden.mean(axis=0), hidden.max(axis=0)], axis=-1)
+        z = self.projection @ pooled
         z = (z - z.mean()) / math.sqrt(z.var() + self.norm_eps) * self.norm_weight + self.norm_bias
         out = self.head_weight @ z + self.head_bias
         if not np.isfinite(out).all():
             raise FloatingPointError("nonfinite-model-output")
         return out
 
-    def score(self, command, shell="bash"):
+    def score(self, command: str, shell: str = "bash") -> dict:
         result = {
             "score": None,
             "classification": "review",
@@ -136,8 +120,8 @@ class LancetNano:
         except FloatingPointError:
             return {**result, "reason": "nonfinite-model-output"}
         cal = self.meta["calibration"]
-        z = cal["scale"] * risk + cal["bias"]
-        score = 1 / (1 + math.exp(-z)) if z >= 0 else math.exp(z) / (1 + math.exp(z))
+        z = cal["scale"] * float(risk) + cal["bias"]
+        score = 1.0 / (1.0 + math.exp(-z)) if z >= 0 else math.exp(z) / (1.0 + math.exp(z))
         band = (
             "risky" if risk >= self.meta["riskyLogitThreshold"]
             else "review" if risk >= self.meta["reviewLogitThreshold"]

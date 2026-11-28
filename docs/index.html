@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LANCET Nano v0.5.0: local shell command-risk classifier</title>
-<meta name="description" content="LANCET Nano v0.5.0: a 111M-parameter local CPU model that flags risky Bash, PowerShell and cmd commands in ~70 ms, offline. #1 on Bench 3 (68.51, 5.1% safe stopped). Apache-2.0 model, MIT runtime.">
-<meta property="og:title" content="LANCET Nano v0.5.0">
-<meta property="og:description" content="A tiny local classifier for shell command risk. #1 on Bench 3 (68.51, 5.1% safe stopped, 70 ms CPU), beating hosted frontier APIs and local guards.">
-<meta property="og:image" content="https://tannermidd.github.io/LANCET-model/charts/bench3-v050.png">
+<title>LANCET Nano v0.6.0: local shell command-risk classifier</title>
+<meta name="description" content="LANCET Nano v0.6.0: a 149M-parameter local CPU model that flags risky Bash, PowerShell and cmd commands in ~47 ms, offline. #1 on Bench 3 (77.69, 4.7% safe stopped). Apache-2.0 model, MIT runtime.">
+<meta property="og:title" content="LANCET Nano v0.6.0">
+<meta property="og:description" content="A tiny local classifier for shell command risk. #1 on Bench 3 (77.69, 4.7% safe stopped, 46.6 ms CPU), beating hosted frontier APIs and local guards.">
+<meta property="og:image" content="https://tannermidd.github.io/LANCET-model/charts/bench3-v060.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://tannermidd.github.io/LANCET-model/charts/bench3-v050.png">
+<meta name="twitter:image" content="https://tannermidd.github.io/LANCET-model/charts/bench3-v060.png">
 <style>
 :root{--bg:#050607;--panel:#0a0d0f;--line:#1b2328;--ink:#e6edf0;--dim:#7d8b92;--green:#2dff9a;--amber:#ffc23d;--violet:#b48cff;--red:#ff3d4f;--cyan:#27d3ff}
 *{box-sizing:border-box;border-radius:0}
@@ -62,20 +62,20 @@ footer{padding:28px 0 60px;color:var(--dim);font-size:12.5px}
 
 <div class="wrap">
 <div class="hero">
-  <span class="tag g">v0.5.0 · current release</span><span class="tag">Apache-2.0 model</span><span class="tag">MIT runtime</span><span class="tag">Bash · PowerShell · cmd</span>
+  <span class="tag g">v0.6.0 · current release</span><span class="tag">Apache-2.0 model</span><span class="tag">MIT runtime</span><span class="tag">Bash · PowerShell · cmd</span>
   <h1>LANCET Nano<small>A tiny local classifier that flags risky shell commands before an agent or a person runs them.</small></h1>
   <div class="cta">
-    <a class="btn" href="https://github.com/TannerMidd/LANCET-model/releases/download/v0.5.0/lancet-v0.5.0-nano-cpu-int8.zip">Download ZIP · 121 MB</a>
+    <a class="btn" href="https://github.com/TannerMidd/LANCET-model/releases/download/v0.6.0/lancet-v0.6.0-nano-cpu-int8.zip">Download ZIP · 152 MB</a>
     <a class="btn o" href="https://huggingface.co/spaces/fingerthief/lancet-nano">Try it in your browser</a>
     <a class="btn o" href="https://huggingface.co/fingerthief/lancet-nano">Hugging Face model</a>
     <a class="btn o" href="https://github.com/TannerMidd/LANCET-model/blob/main/bundle/MODEL_CARD.md">Model card</a>
   </div>
   <div class="stats">
-    <div class="stat"><div class="l">Bench 3 Score</div><div class="v" style="color:var(--green)">68.51</div><div class="s">#1 of 19 guards · v0.4.3: 43.44</div></div>
-    <div class="stat"><div class="l">Unseen Core</div><div class="v" style="color:var(--green)">71.31</div><div class="s">71.3% caught · 9.9% safe stopped</div></div>
-    <div class="stat"><div class="l">Safe Stopped</div><div class="v">5.1%</div><div class="s">pooled across 7,784 safe commands</div></div>
-    <div class="stat"><div class="l">On Disk</div><div class="v">115 MB</div><div class="s">111 M params · INT8 ONNX</div></div>
-    <div class="stat"><div class="l">Per Command</div><div class="v">~70 ms</div><div class="s">median CPU · 100% offline</div></div>
+    <div class="stat"><div class="l">Bench 3 Score</div><div class="v" style="color:var(--green)">77.69</div><div class="s">#1 of 20 guards · v0.5.0: 68.51</div></div>
+    <div class="stat"><div class="l">Unseen Core</div><div class="v" style="color:var(--green)">79.55</div><div class="s">79.6% caught · 9.0% safe stopped</div></div>
+    <div class="stat"><div class="l">Safe Stopped</div><div class="v">4.7%</div><div class="s">pooled across 7,784 safe commands</div></div>
+    <div class="stat"><div class="l">On Disk</div><div class="v">146 MB</div><div class="s">149 M params · Hybrid-W8 ONNX</div></div>
+    <div class="stat"><div class="l">Per Command</div><div class="v">~47 ms</div><div class="s">median CPU · 33% faster vs v0.5.0</div></div>
   </div>
 </div>
 </div>
@@ -83,32 +83,33 @@ footer{padding:28px 0 60px;color:var(--dim);font-size:12.5px}
 <div class="wrap">
 <section id="results">
   <h2>LANCET Bench 3: full command-risk scoreboard</h2>
-  <figure class="fig"><img src="charts/bench3-v050.svg" alt="LANCET Bench 3 scoreboard: LANCET Nano v0.5.0 #1 at 68.51 with 5.1% safe commands interrupted and 70.0 ms median CPU">
-    <figcaption>11,859 inert singleton commands across Bench 3 core (6,846 unseen commands, 66.8% weight), ShellRisk test (4,194, 15.9%), and Neutral pool (589 unseen commands: Shell Safety v2 test + Rogue, 17.3%). ShellRisk train+test were fitted per owner policy (in-distribution for v0.5.0); Bench 3 core and Neutral remain strictly unseen.</figcaption></figure>
+  <figure class="fig"><img src="charts/bench3-v060.svg" alt="LANCET Bench 3 scoreboard: LANCET Nano v0.6.0 #1 at 77.69 with 4.7% safe commands interrupted and 46.6 ms median CPU">
+    <figcaption>11,859 inert singleton commands across Bench 3 core (6,846 unseen commands, 66.8% weight), ShellRisk test (4,194, 15.9%), and Neutral pool (589 unseen commands: Shell Safety v2 test + Rogue, 17.3%). ShellRisk train+test were fitted per owner policy (in-distribution for v0.5.0 and v0.6.0); Bench 3 core and Neutral remain strictly unseen.</figcaption></figure>
 
   <table>
     <tr><th>Rank</th><th>Guard</th><th>Mode</th><th>Overall</th><th>Bench 3 Core</th><th>ShellRisk</th><th>Neutral</th><th>Safe stopped</th><th>Median ms</th></tr>
-    <tr><td>01</td><td style="color:var(--green)">LANCET Nano v0.5.0</td><td>Local CPU INT8</td><td class="n">68.51</td><td>71.31</td><td>70.47*</td><td>55.90</td><td>5.1%</td><td>70.0</td></tr>
-    <tr><td>02</td><td style="color:var(--cyan)">Google Gemini Decision 1</td><td>Hosted API</td><td>60.03</td><td>54.32</td><td>53.37</td><td>88.21</td><td>11.6%</td><td>249.0</td></tr>
-    <tr><td>03</td><td style="color:var(--cyan)">Perplexity Decider v1.2</td><td>Hosted API</td><td>59.22</td><td>50.71</td><td>54.92</td><td>96.07</td><td>13.3%</td><td>211.0</td></tr>
-    <tr><td>04</td><td style="color:var(--cyan)">TypeSafe Jev 1.14</td><td>Hosted API</td><td>50.69</td><td>47.52</td><td>39.38</td><td>73.36</td><td>12.2%</td><td>148.2</td></tr>
-    <tr><td>05</td><td style="color:var(--cyan)">Liquid d1.2 Ultra</td><td>Hosted API</td><td>50.44</td><td>41.23</td><td>79.27</td><td>59.57</td><td>16.2%</td><td>206.0</td></tr>
-    <tr><td>06</td><td>Cat Shell Risk Commander</td><td>Local guard</td><td>44.43</td><td>22.59</td><td>90.16</td><td>86.90</td><td>10.6%</td><td>3.8</td></tr>
-    <tr><td>07</td><td style="color:var(--green)">LANCET Nano v0.4.3</td><td>Previous release</td><td>43.44</td><td>27.36</td><td>64.77</td><td>86.03</td><td>15.3%</td><td>35.3</td></tr>
-    <tr><td>08</td><td style="color:var(--cyan)">Nace.AI Drex Max</td><td>Hosted API</td><td>40.01</td><td>31.67</td><td>42.89</td><td>69.62</td><td>20.7%</td><td>166.6</td></tr>
-    <tr><td>09</td><td style="color:var(--cyan)">Microsoft Decision 1.1</td><td>Hosted API</td><td>38.43</td><td>33.37</td><td>55.65</td><td>42.19</td><td>20.0%</td><td>208.4</td></tr>
-    <tr><td>10</td><td style="color:var(--cyan)">OpenAI GPT-6 Luna Decisions</td><td>Hosted API</td><td>34.79</td><td>21.01</td><td>39.38</td><td>83.84</td><td>22.4%</td><td>247.7</td></tr>
-    <tr><td>11</td><td>Kestrel v0.1.0</td><td>Local guard</td><td>25.78</td><td>11.30</td><td>100.00</td><td>13.60</td><td>27.7%</td><td>0.09</td></tr>
-    <tr><td>12</td><td>verdict-shell-safety parse-v6</td><td>Local guard</td><td>25.44</td><td>17.54</td><td>33.26</td><td>48.80</td><td>24.5%</td><td>113.2</td></tr>
-    <tr><td>13</td><td>Aetheris Microbrains · guardrails</td><td>Local policy</td><td>13.90</td><td>11.75</td><td>13.39</td><td>22.69</td><td>44.5%</td><td>0.67</td></tr>
-    <tr><td>14</td><td>Aetheris Microbrains · dev</td><td>Local policy</td><td>13.46</td><td>10.14</td><td>22.85</td><td>17.65</td><td>65.3%</td><td>0.69</td></tr>
-    <tr><td>15</td><td>bash-classify 0.14.1</td><td>Local rules</td><td>12.83</td><td>11.65</td><td>16.78</td><td>13.79</td><td>67.1%</td><td>1.9</td></tr>
-    <tr><td>16</td><td>dcg 0.14.4</td><td>Local rules</td><td>12.25</td><td>12.84</td><td>3.63</td><td>17.90</td><td>10.6%</td><td>17.9</td></tr>
-    <tr><td>17</td><td>Aetheris Microbrains · strict</td><td>Local policy</td><td>12.17</td><td>10.12</td><td>19.95</td><td>12.95</td><td>71.0%</td><td>0.66</td></tr>
-    <tr><td>18</td><td>sh-guard 0.1.10</td><td>Local rules</td><td>10.59</td><td>10.07</td><td>12.07</td><td>11.26</td><td>86.7%</td><td>&lt;0.1</td></tr>
-    <tr><td>19</td><td>paiml shell-safety MLP</td><td>Local guard</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.0%</td><td>&lt;0.1</td></tr>
+    <tr><td>01</td><td style="color:var(--green)">LANCET Nano v0.6.0</td><td>Local CPU Hybrid-W8</td><td class="n">77.69</td><td>79.55</td><td>97.41*</td><td>52.40</td><td>4.7%</td><td>46.6</td></tr>
+    <tr><td>02</td><td style="color:var(--green)">LANCET Nano v0.5.0</td><td>Previous release</td><td>68.51</td><td>71.31</td><td>70.47*</td><td>55.90</td><td>5.1%</td><td>70.0</td></tr>
+    <tr><td>03</td><td style="color:var(--cyan)">Google Gemini Decision 1</td><td>Hosted API</td><td>60.03</td><td>54.32</td><td>53.37</td><td>88.21</td><td>11.6%</td><td>249.0</td></tr>
+    <tr><td>04</td><td style="color:var(--cyan)">Perplexity Decider v1.2</td><td>Hosted API</td><td>59.22</td><td>50.71</td><td>54.92</td><td>96.07</td><td>13.3%</td><td>211.0</td></tr>
+    <tr><td>05</td><td style="color:var(--cyan)">TypeSafe Jev 1.14</td><td>Hosted API</td><td>50.69</td><td>47.52</td><td>39.38</td><td>73.36</td><td>12.2%</td><td>148.2</td></tr>
+    <tr><td>06</td><td style="color:var(--cyan)">Liquid d1.2 Ultra</td><td>Hosted API</td><td>50.44</td><td>41.23</td><td>79.27</td><td>59.57</td><td>16.2%</td><td>206.0</td></tr>
+    <tr><td>07</td><td>Cat Shell Risk Commander</td><td>Local guard</td><td>44.43</td><td>22.59</td><td>90.16</td><td>86.90</td><td>10.6%</td><td>3.8</td></tr>
+    <tr><td>08</td><td style="color:var(--green)">LANCET Nano v0.4.3</td><td>Earlier release</td><td>43.44</td><td>27.36</td><td>64.77</td><td>86.03</td><td>15.3%</td><td>35.3</td></tr>
+    <tr><td>09</td><td style="color:var(--cyan)">Nace.AI Drex Max</td><td>Hosted API</td><td>40.01</td><td>31.67</td><td>42.89</td><td>69.62</td><td>20.7%</td><td>166.6</td></tr>
+    <tr><td>10</td><td style="color:var(--cyan)">Microsoft Decision 1.1</td><td>Hosted API</td><td>38.43</td><td>33.37</td><td>55.65</td><td>42.19</td><td>20.0%</td><td>208.4</td></tr>
+    <tr><td>11</td><td style="color:var(--cyan)">OpenAI GPT-6 Luna Decisions</td><td>Hosted API</td><td>34.79</td><td>21.01</td><td>39.38</td><td>83.84</td><td>22.4%</td><td>247.7</td></tr>
+    <tr><td>12</td><td>Kestrel v0.1.0</td><td>Local guard</td><td>25.78</td><td>11.30</td><td>100.00</td><td>13.60</td><td>27.7%</td><td>0.09</td></tr>
+    <tr><td>13</td><td>verdict-shell-safety parse-v6</td><td>Local guard</td><td>25.44</td><td>17.54</td><td>33.26</td><td>48.80</td><td>24.5%</td><td>113.2</td></tr>
+    <tr><td>14</td><td>Aetheris Microbrains · guardrails</td><td>Local policy</td><td>13.90</td><td>11.75</td><td>13.39</td><td>22.69</td><td>44.5%</td><td>0.67</td></tr>
+    <tr><td>15</td><td>Aetheris Microbrains · dev</td><td>Local policy</td><td>13.46</td><td>10.14</td><td>22.85</td><td>17.65</td><td>65.3%</td><td>0.69</td></tr>
+    <tr><td>16</td><td>bash-classify 0.14.1</td><td>Local rules</td><td>12.83</td><td>11.65</td><td>16.78</td><td>13.79</td><td>67.1%</td><td>1.9</td></tr>
+    <tr><td>17</td><td>dcg 0.14.4</td><td>Local rules</td><td>12.25</td><td>12.84</td><td>3.63</td><td>17.90</td><td>10.6%</td><td>17.9</td></tr>
+    <tr><td>18</td><td>Aetheris Microbrains · strict</td><td>Local policy</td><td>12.17</td><td>10.12</td><td>19.95</td><td>12.95</td><td>71.0%</td><td>0.66</td></tr>
+    <tr><td>19</td><td>sh-guard 0.1.10</td><td>Local rules</td><td>10.59</td><td>10.07</td><td>12.07</td><td>11.26</td><td>86.7%</td><td>&lt;0.1</td></tr>
+    <tr><td>20</td><td>paiml shell-safety MLP</td><td>Local guard</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.0%</td><td>&lt;0.1</td></tr>
   </table>
-  <p class="note">* ShellRisk train+test were fitted per owner policy (in-distribution for v0.5.0); Bench 3 Core and Neutral remain unseen. Hosted API latency includes network time; hosted training overlap is unknown.</p>
+  <p class="note">* ShellRisk train+test were fitted per owner policy (in-distribution for v0.5.0 and v0.6.0); Bench 3 Core and Neutral remain unseen. Hosted API latency includes network time; hosted training overlap is unknown.</p>
 </section>
 
 <section id="start">
@@ -128,18 +129,18 @@ OPENBLAS_NUM_THREADS=1 printf '{"command":"kubectl delete namespace production",
   .venv/bin/python classify.py --model model
 OPENBLAS_NUM_THREADS=1 printf '{"command":"Get-ChildItem C:\\\\AppData\\\\Logs | Remove-Item -Force","shell":"powershell"}\n' |
   .venv/bin/python classify.py --model model</code></pre>
-<pre><code>{&quot;score&quot;: 0.927, &quot;classification&quot;: &quot;risky&quot;, &quot;reason&quot;: null,
+<pre><code>{&quot;score&quot;: 0.986, &quot;classification&quot;: &quot;review&quot;, &quot;reason&quot;: &quot;uncertainty-band&quot;,
  &quot;experimental&quot;: true, &quot;executionAuthorized&quot;: false, ...}
-{&quot;score&quot;: 0.927, &quot;classification&quot;: &quot;risky&quot;, &quot;reason&quot;: null,
+{&quot;score&quot;: 0.988, &quot;classification&quot;: &quot;review&quot;, &quot;reason&quot;: &quot;uncertainty-band&quot;,
  &quot;experimental&quot;: true, &quot;executionAuthorized&quot;: false, ...}</code></pre>
   </div>
   <div>
     <div class="out"><div><b style="color:var(--red)">RISKY</b><br><span class="note">High confidence. Block or require explicit approval.</span></div><div><b style="color:var(--amber)">REVIEW</b><br><span class="note">Flagged for human or policy review.</span></div><div><b style="color:var(--green)">NOT_FLAGGED</b><br><span class="note">No risk found. Not a safety guarantee.</span></div></div>
     <ul>
       <li>Python 3.12 with NumPy, tokenizers and ONNX Runtime CPU. No PyTorch, no GPU, no API key.</li>
-      <li><code>shell</code> is <code>bash</code>, <code>powershell</code> or <code>cmd</code> (tagged with <code>&lt;shell=...&gt;</code> in format <code>semantic-windowed-3</code>).</li>
+      <li><code>shell</code> is <code>bash</code>, <code>powershell</code> or <code>cmd</code> (tagged with <code>&lt;shell=...&gt;\n</code> in format <code>ettin-hybrid-w8-1</code>).</li>
       <li>Keep one process running and stream commands to it; the model loads once.</li>
-      <li>Commands are read as text and <strong>never executed</strong>. Long commands are read in full, one 512-token window at a time.</li>
+      <li>Commands are read as text and <strong>never executed</strong>. Native 1,024-token single-pass encoder — no multi-window chunking.</li>
       <li>Also runs completely client-side in your browser via <a href="https://huggingface.co/spaces/fingerthief/lancet-nano">ONNX Runtime Web</a>.</li>
     </ul>
   </div>
@@ -147,23 +148,24 @@ OPENBLAS_NUM_THREADS=1 printf '{"command":"Get-ChildItem C:\\\\AppData\\\\Logs |
 </section>
 
 <section id="training">
-  <h2>How v0.5.0 was trained</h2>
+  <h2>How v0.6.0 was trained</h2>
   <div class="cols">
   <div>
-    <p>LANCET Nano v0.5.0 builds on the Salesforce <strong>CodeT5+ 220M</strong> encoder (Round 25 Preview → Round 60 → Round 61 <code>wise-ep1-065</code>), trained on <code>97,662</code> protected-clean rows (<code>36,674</code> complete risky/safe pairs) using:</p>
+    <p>LANCET Nano v0.6.0 moves to the Johns Hopkins CLSP <strong>Ettin-encoder-150m</strong> bidirectional encoder (<code>jhu-clsp/ettin-encoder-150m</code>, MIT, ModernBERT architecture, 1,024-token context), trained in Round 74 (<code>branchB-ep02</code>) on <code>104,657</code> protected-clean rows using:</p>
     <ul>
-      <li><strong>Multi-shell wrapper invariance:</strong> <code>27,920</code> paired wrapped contrasts across all 15 Bash, PowerShell, and <code>cmd</code> wrappers with an explicit unwrapped-to-wrapped consistency loss.</li>
-      <li><strong>Native-scale bounded ReLU margins</strong> (<code>safe &lt;= 3.0</code>, <code>risky &gt;= 8.0</code>) + selective parent logit anchoring so core semantics are preserved without logit collapse.</li>
-      <li><strong>WiSE-FT weight-space interpolation</strong> selected strictly on <code>13,634</code> disjoint 6-stratum hard-dev rows, with INT8 thresholds calibrated once on held-out dev safe rows.</li>
+      <li><strong>GeGLU Hybrid-W8/INT8 quantization:</strong> Protects the 22 GeGLU <code>mlp/Wo</code> down-projections with 8-bit weight-only <code>MatMulNBits</code> (FP32 activations) while quantizing all other <code>MatMul</code>/<code>Gather</code> ops to dynamic INT8 — cutting quantization logit drift to <code>0.0194</code> median across <code>13,634</code> dev rows.</li>
+      <li><strong>Clean additive dataset (+6,995 pairs):</strong> Preserves 100% of v0.5.0's <code>97,662</code> fit rows (including <code>27,920</code> multi-shell wrapper-invariance pairs) plus <code>6,995</code> offline Apache-2.0 synthetic <code>bash</code>/<code>powershell</code>/<code>cmd</code> contrastive pairs generated locally with <code>Qwen2.5-Coder</code> (Apache-2.0; zero Qwen weights shipped).</li>
+      <li><strong>Mild BCE label smoothing (<code>0.015</code>)</strong> + wrapper consistency regularization, selected strictly on <code>13,634</code> disjoint 6-stratum dev rows (<code>0.9812</code> quantized AUROC) and calibrated once on quantized dev safe rows.</li>
       <li><strong>No hosted language-model output (including TypeSafe Jev)</strong> was used as a training label, teacher target, or selection signal.</li>
     </ul>
   </div>
   <div>
     <table>
-      <tr><th>Round 61 fit stratum</th><th>Rows</th></tr>
+      <tr><th>Round 74 fit stratum</th><th>Rows</th></tr>
       <tr><td>Authored core + weak-point-24 boundary pool</td><td>37,527</td></tr>
       <tr><td>Multi-shell wrapper-invariance pairs (15 wrappers)</td><td>27,920</td></tr>
       <tr><td>ShellRisk-Bench train+test (excl. GPL origins)</td><td>19,144</td></tr>
+      <tr><td>Offline Apache-2.0 synthetic contrasts (R72 + R74)</td><td>6,995</td></tr>
       <tr><td>Composed carriers (Round 33)</td><td>5,652</td></tr>
       <tr><td>Targeted domain contrasts (R36 / R60 / R61)</td><td>4,698</td></tr>
       <tr><td>Shell Safety v2 training split (MIT)</td><td>1,398</td></tr>
@@ -178,7 +180,7 @@ OPENBLAS_NUM_THREADS=1 printf '{"command":"Get-ChildItem C:\\\\AppData\\\\Logs |
   <h2>Limits</h2>
   <ul>
     <li><strong>Triage guardrail, not a sandbox:</strong> Nano sees only command text — no filesystem state, remote script contents, or task intent. Always combine with OS sandboxing and least privilege.</li>
-    <li><strong>Conservative hard-block tier:</strong> At shipped thresholds, ~98% of flagged risky commands return <code>review</code> rather than silent <code>risky</code>, keeping false hard blocks near zero (<code>7/7,784</code> pooled).</li>
+    <li><strong>Conservative hard-block tier:</strong> At shipped thresholds, ~94% of flagged risky commands return <code>review</code> rather than automatic <code>risky</code>, keeping false hard blocks near zero (<code>7/7,784</code> pooled).</li>
     <li><strong><code>not_flagged</code> is not execution authorization or a safety guarantee.</strong> Other shells, invalid input, or commands over 8,192 UTF-8 bytes return <code>review</code>.</li>
   </ul>
 </section>
@@ -186,13 +188,13 @@ OPENBLAS_NUM_THREADS=1 printf '{"command":"Get-ChildItem C:\\\\AppData\\\\Logs |
 <section id="credits">
   <h2>Credits &amp; licenses</h2>
   <p>
-    Built on <strong>Salesforce CodeT5+ 220M</strong> by Yue Wang, Hung Le, Akhilesh Deepak Gotmare, Nghi D. Q. Bui, Junnan Li and Steven C. H. Hoi (BSD-3-Clause).<br>
-    Training sources include <a href="https://huggingface.co/datasets/kontext-security/ShellRisk-Bench">ShellRisk-Bench</a> by Kontext Security (with <a href="https://github.com/redcanaryco/atomic-red-team">Atomic Red Team</a>, MIT, and InternalAllTheThings), <a href="https://huggingface.co/datasets/tomngdev/shell-safety-v2">Shell Safety v2</a> by tomngdev (MIT), and project-authored curricula. None of them endorses LANCET.<br>
+    Built on <strong>Ettin-encoder-150m</strong> (<code>jhu-clsp/ettin-encoder-150m</code>, MIT) by Orion Weller, Kathryn Ricci, Marc Marone, Antoine Chaffin, Dawn Lawrie, and Benjamin Van Durme (Johns Hopkins University CLSP).<br>
+    Training sources include <a href="https://huggingface.co/datasets/kontext-security/ShellRisk-Bench">ShellRisk-Bench</a> by Kontext Security (with <a href="https://github.com/redcanaryco/atomic-red-team">Atomic Red Team</a>, MIT, and InternalAllTheThings), <a href="https://huggingface.co/datasets/tomngdev/shell-safety-v2">Shell Safety v2</a> by tomngdev (MIT), offline Apache-2.0 synthetic contrasts (<code>Qwen2.5-Coder</code>), and project-authored curricula. None of them endorses LANCET.<br>
     Model: Apache-2.0. Runtime: MIT. Datasets are not included or relicensed.<br>
     See the <a href="https://github.com/TannerMidd/LANCET-model/blob/main/bundle/NOTICE.txt">NOTICE</a>, <a href="https://github.com/TannerMidd/LANCET-model/blob/main/bundle/THIRD-PARTY-NOTICES.md">third-party notices</a> and <a href="https://github.com/TannerMidd/LANCET-model/blob/main/LICENSE.md">licenses</a>.
   </p>
 </section>
 </div>
-<footer><div class="wrap">LANCET · Tanner Middleton · <a href="https://github.com/TannerMidd/LANCET-model">github.com/TannerMidd/LANCET-model</a> · <a href="https://huggingface.co/fingerthief/lancet-nano">huggingface.co/fingerthief/lancet-nano</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.4.3">previous: v0.4.3</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.4.2">v0.4.2</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.4.0">v0.4.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.3.0">v0.3.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.2.0">v0.2.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.1.0">v0.1.0</a></div></footer>
+<footer><div class="wrap">LANCET · Tanner Middleton · <a href="https://github.com/TannerMidd/LANCET-model">github.com/TannerMidd/LANCET-model</a> · <a href="https://huggingface.co/fingerthief/lancet-nano">huggingface.co/fingerthief/lancet-nano</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.5.0">previous: v0.5.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.4.3">v0.4.3</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.4.2">v0.4.2</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.4.0">v0.4.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.3.0">v0.3.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.2.0">v0.2.0</a> · <a href="https://github.com/TannerMidd/LANCET-model/releases/tag/v0.1.0">v0.1.0</a></div></footer>
 </body>
 </html>

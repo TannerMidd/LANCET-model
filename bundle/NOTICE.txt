@@ -1,29 +1,23 @@
-LANCET Nano v0.5.0 - experimental command-risk classifier (Bash, PowerShell, cmd)
+LANCET Nano v0.6.0 - experimental command-risk classifier (Bash, PowerShell, cmd)
 
 LANCET-specific contributions and runtime:
 Copyright (c) 2026 Tanner Middleton
 Model assets: Apache License, Version 2.0; see MODEL-LICENSE.md.
 Runtime and project-authored code: MIT; see licenses/pi-jev-guard-MIT.txt.
 
-Pretrained model: Salesforce/codet5p-220m (CodeT5+ 220M)
-Revision: 2b92f36e2782341a50551759fdba0dd15e821f99
-The original model card declares BSD-3-Clause and is retained in
-licenses/codet5p-220m-upstream-model-card.md.
-https://huggingface.co/Salesforce/codet5p-220m/tree/2b92f36e2782341a50551759fdba0dd15e821f99
-Copyright (c) 2021, Salesforce.com, Inc. All rights reserved.
-Full BSD-3-Clause notice, conditions and disclaimer:
-licenses/CodeT5-BSD-3-Clause.txt.
-The tokenizer files match the CodeT5 byte-BPE tokenizer shipped with earlier
-LANCET releases (from Salesforce/CodeT5-small, revision
-b1ee9570c289f21b5922b9c768a1ce12957bf968; card retained in
-licenses/codet5-small-upstream-model-card.md).
+Pretrained model: jhu-clsp/ettin-encoder-150m (Ettin 150M bidirectional encoder)
+Revision: 45d08642849e5c5701b162671ac811b7654bfd9f
+The original model card declares MIT and is retained in
+licenses/ettin-encoder-150m-upstream-model-card.md.
+https://huggingface.co/jhu-clsp/ettin-encoder-150m/tree/45d08642849e5c5701b162671ac811b7654bfd9f
+Full MIT license text: licenses/MIT.txt.
 
-CodeT5+ research credit:
-Yue Wang, Hung Le, Akhilesh Deepak Gotmare, Nghi D. Q. Bui, Junnan Li,
-and Steven C. H. Hoi.
-CodeT5+: Open Code Large Language Models for Code Understanding and
-Generation (2023). https://arxiv.org/abs/2305.07922
-https://github.com/salesforce/CodeT5
+Ettin research credit:
+Orion Weller, Kathryn Ricci, Marc Marone, Antoine Chaffin, Dawn Lawrie,
+and Benjamin Van Durme (Johns Hopkins University CLSP).
+Seq vs. Seq: An Open Suite of Paired Encoders and Decoders (2025).
+https://arxiv.org/abs/2507.11412
+https://github.com/jhu-clsp/ettin-encoder-vs-decoder
 
 Training data credit (no dataset is included or relicensed):
 - ShellRisk-Bench (Kontext Security), huggingface.co/datasets/
@@ -41,14 +35,19 @@ Training data credit (no dataset is included or relicensed):
   revision 3258db497dae218f23d1d648ef2eb7cb6ab5e70c, training split. MIT
   declaration; licenses/shell-safety-v2-license-declaration.md. Labels are
   the dataset author's allow/deny labels.
+- Offline synthetic contrastive pairs (6,995 zero-leak commands across Bash,
+  PowerShell, and cmd) generated and blind-verified offline using open-weight
+  Apache-2.0 models (Qwen/Qwen2.5-Coder-32B-Instruct-AWQ and
+  Qwen/Qwen2.5-Coder-14B-Instruct-AWQ). No Qwen weights are shipped in LANCET.
 
 No output of any hosted language model (including TypeSafe Jev) was used to
 label, filter, select or calibrate LANCET Nano's training data.
 
-MODIFIED UPSTREAM ARTIFACTS: LANCET uses CodeT5+ 220M's encoder with a
-risk-classifier head, fine-tuning, calibration and CPU INT8 ONNX export. It is
-not the unmodified CodeT5+ model. See MODIFICATIONS.md.
+MODIFIED UPSTREAM ARTIFACTS: LANCET uses Ettin-encoder-150m with a trained
+command-risk classification head, fine-tuning, calibration and hybrid W8/INT8
+ONNX export. It is not the unmodified Ettin model. See MODIFICATIONS.md.
 
 These attribution notices do not amend the applicable licenses. No endorsement
-by Salesforce, the CodeT5 authors, Hugging Face, Kontext Security, Red Canary,
-the dataset providers or other credited contributors is claimed.
+by Johns Hopkins University, CLSP, the Ettin authors, Hugging Face, Kontext
+Security, Red Canary, the dataset providers or other credited contributors
+is claimed.

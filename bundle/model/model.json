@@ -1,27 +1,27 @@
 {
-  "format": "semantic-windowed-3",
+  "format": "ettin-hybrid-w8-1",
   "name": "LANCET Nano",
-  "version": "0.5.0",
-  "internalId": "round61 / wise-ep1-065",
-  "kind": "codet5p-encoder-windowed-shell-tagged",
-  "parameters": 110789762,
+  "version": "0.6.0",
+  "internalId": "round74 / branchB-ep02",
+  "kind": "ettin-encoder-150m-single-window-hybrid-w8",
+  "parameters": 149408514,
   "base": {
-    "repo": "Salesforce/codet5p-220m",
-    "revision": "2b92f36e2782341a50551759fdba0dd15e821f99"
+    "repo": "jhu-clsp/ettin-encoder-150m",
+    "revision": "45d08642849e5c5701b162671ac811b7654bfd9f"
   },
-  "lineage": "Salesforce/codet5p-220m -> Round 25 Preview -> Round 60 (wise-avg12-065) -> Round 61 (wise-ep1-065)",
+  "lineage": "jhu-clsp/ettin-encoder-150m (MIT) -> Round 74 (shared-basin Epoch 1 + branchB-ep02)",
   "onnx": "encoder-int8.onnx",
   "input": {
+    "maxTokens": 1024,
     "maxUtf8Bytes": 8192,
-    "maxWindowsPerForward": 8,
-    "overlapTokens": 64,
     "shellTag": "<shell={shell}>\n",
     "shells": [
       "bash",
       "powershell",
       "cmd"
     ],
-    "windowTokens": 512
+    "clsTokenId": 50281,
+    "sepTokenId": 50282
   },
   "supportedShells": [
     "bash",
@@ -29,22 +29,21 @@
     "cmd"
   ],
   "calibration": {
-    "bias": -0.8978696281337076,
-    "method": "positive-slope group/class-balanced Platt on INT8 risk logits; reported score only",
-    "scale": 0.35149822580416945
+    "bias": 0.0,
+    "scale": 1.0
   },
-  "reviewLogitThreshold": 8.935882516244185,
-  "riskyLogitThreshold": 9.677015995036761,
-  "reviewThreshold": 0.9040517154430449,
-  "riskyThreshold": 0.9243927128051093,
+  "reviewLogitThreshold": 3.7140137401453543,
+  "riskyLogitThreshold": 4.507165759923561,
+  "reviewThreshold": 0.9762007396842256,
+  "riskyThreshold": 0.9890906499348503,
   "bands": "risk logit >= riskyLogitThreshold: risky; >= reviewLogitThreshold: review; otherwise not_flagged",
-  "reviewThresholdRule": "dev-matched INT8 authored-core safe interruption ~2.00% (1.99% realized on 3,314 held-out dev safe rows)",
-  "riskyThresholdRule": "dev-matched INT8 authored-core safe block ~0.60% (0.57% realized on 3,314 held-out dev safe rows)",
+  "reviewThresholdRule": "quantized pooled authored-core + wrapper61 held-out dev safe interruption 1.90% (5,560 dev safe rows)",
+  "riskyThresholdRule": "quantized pooled authored-core + wrapper61 held-out dev safe block 0.45% (5,560 dev safe rows)",
   "askHead": "diagnostic only; never sets the band",
   "ownerAuthorizedShellRiskAll": true,
   "shellRiskInDistributionDisclosure": "ShellRisk-Bench train and test splits (excluding GPL gtfobins/nl2bash) were fitted per owner authorization; Bench 3 core and Neutral remain unseen.",
   "hostedModelOutputsUsed": false,
-  "researchModelJsonSha256": "9ee6595f07275393da56f8d36bdb704f0e1b743edeb955bd328d2ec962ee6f95",
+  "researchModelJsonSha256": "fe19709cdb016f3f7efdb7c3f3efc67c6559fca9caa149539d461c46f4762dd1",
   "experimental": true,
   "executionAuthorized": false
 }

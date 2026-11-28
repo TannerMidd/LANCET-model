@@ -1,61 +1,62 @@
 {
-  "format": "lancet-web-head-1",
+  "format": "lancet-web-head-2",
   "dtype": "float32",
   "byteOrder": "little",
   "order": "C",
   "hidden": 768,
+  "projDim": 256,
   "normEps": 1e-05,
   "tensors": [
     {
       "name": "projection",
       "shape": [
-        768,
+        256,
         1536
       ],
       "offset": 0,
-      "bytes": 4718592
+      "bytes": 1572864
     },
     {
       "name": "norm_weight",
       "shape": [
-        768
+        256
       ],
-      "offset": 4718592,
-      "bytes": 3072
+      "offset": 1572864,
+      "bytes": 1024
     },
     {
       "name": "norm_bias",
       "shape": [
-        768
+        256
       ],
-      "offset": 4721664,
-      "bytes": 3072
+      "offset": 1573888,
+      "bytes": 1024
     },
     {
       "name": "head_weight",
       "shape": [
         2,
-        768
+        256
       ],
-      "offset": 4724736,
-      "bytes": 6144
+      "offset": 1574912,
+      "bytes": 2048
     },
     {
       "name": "head_bias",
       "shape": [
         2
       ],
-      "offset": 4730880,
+      "offset": 1576960,
       "bytes": 8
     }
   ],
   "bin": {
     "file": "head.bin",
-    "bytes": 4730888,
-    "sha256": "ec3bb3234129f43d98eb275b5c25fab831614e006f8cb57ed1320c69b328af36"
+    "bytes": 1576968,
+    "sha256": "5592c6decfb44f3f508b9da4d6ac7e457ef995cd5db59486f5d738c4828055f6"
   },
   "source": {
     "file": "head.npz",
-    "sha256": "5a77449a1f037830e84eb1816e0913b162b12fc8999005c74a37ff2cee600031"
+    "sha256": "8fc5ceca01e15497ac591cfa5eefaa18e9932540d6e9ff8ff77261a0edfe3f4f"
   }
 }

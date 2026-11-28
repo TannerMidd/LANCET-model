@@ -1,29 +1,30 @@
 {
   "validationComplete": true,
-  "format": "semantic-windowed-3",
-  "method": "ORT dynamic QUInt8 per-channel MatMul/Gather encoder (Round 61 research export, unchanged); head in NumPy float64",
+  "format": "ettin-hybrid-w8-1",
+  "method": "ORT MatMulNBits 8-bit weight-only (block_size=32, FP32 activations) on all 22 GeGLU mlp/Wo nodes + dynamic per-channel QUInt8 on remaining MatMul/Gather; head in NumPy float64",
   "sha256": {
-    "encoder-int8.onnx": "23f347feddc8c51517ccf2096817d6ed107a32fdbd9215691a776f59f51f74b6",
-    "head.npz": "5a77449a1f037830e84eb1816e0913b162b12fc8999005c74a37ff2cee600031",
-    "vocab.json": "43bb485f4de0f2fd49b370bef4efab23ea3ab6d0019e72bdd9cec1436a6eaa2b",
-    "merges.txt": "5d346f84939a98df0cde902df7d60154b461cde1b90dc653ab9b81d74e752a4d",
-    "model.json": "61bb57012d5a9bd299ff3f95468d0070d7cd2e8e3539959dc40ecfb4c778d949",
-    "head.json": "1fdfe1e1ddd69164f9cf7d21ed978097792bafdb78215050c16c695cd9c13481",
-    "head.bin": "ec3bb3234129f43d98eb275b5c25fab831614e006f8cb57ed1320c69b328af36"
+    "encoder-int8.onnx": "71925e633be0e615a0957f337d5edd6069c149b728a9a8b2e5b735bad2925156",
+    "head.npz": "8fc5ceca01e15497ac591cfa5eefaa18e9932540d6e9ff8ff77261a0edfe3f4f",
+    "tokenizer.json": "c7a995f78d60cc3c253902f4b5becfe2f9d0b44f78e6e2f81a343a0cb71789e6",
+    "tokenizer_config.json": "239885aa9c2ae7d31caf67e9a284f8741cb87846847a4ef74627efa3b6f33eb3",
+    "model.json": "4e3ef4c870f049fccd5fd2a255cbeebbf6c6bb73db8f1f2599101b926b5196cf",
+    "head.json": "4457323afcc254e358722028747d493aec18bd99bbe2ee4f2cd41528c2f49fd0",
+    "head.bin": "5592c6decfb44f3f508b9da4d6ac7e457ef995cd5db59486f5d738c4828055f6"
   },
   "bytes": {
-    "encoder-int8.onnx": 110550532,
-    "head.npz": 4732426,
-    "vocab.json": 703051,
-    "merges.txt": 294364,
-    "model.json": 1964,
-    "head.json": 1059,
-    "head.bin": 4730888
+    "encoder-int8.onnx": 153033933,
+    "head.npz": 1578506,
+    "tokenizer.json": 3583327,
+    "tokenizer_config.json": 379,
+    "model.json": 1810,
+    "head.json": 1077,
+    "head.bin": 1576968
   },
-  "researchExportSha256": "79a51c0d8ded64a415461241c3379c5e4dac7370ecded763d2b17fe3739f0d59",
+  "researchExportSha256": "fdc1126b336eef79d814116fb8e0f45edc3502b36633ae048c8bd5385a688f9e",
   "parity": {
-    "nativeVsFp32MaxRiskLogitDiff": 3.5540362484098864e-06,
-    "nativeVsFp32MaxAskLogitDiff": 4.595071601887213e-06,
+    "nativeVsFp32MaxRiskLogitDiff": 0.00016357107173758934,
+    "nativeVsFp32MaxAskLogitDiff": 3.0879806069528115e-05,
+    "quantFullDevMedDiff": 0.0194,
     "tolerance": 0.001
   },
   "fp32Shipped": false

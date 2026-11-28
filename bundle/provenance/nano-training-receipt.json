@@ -1,47 +1,12 @@
 {
   "commandsIncluded": false,
-  "dataManifestSha256": "5b252fc657b878563c0e6a0629d48f74a73052cdb50b76f014cbbaf51ed8702c",
+  "dataManifestSha256": "27718946e60304524abd898dce77db2a10151c7110e874b5fbd5156d732128b8",
   "datasetsIncluded": false,
   "devSummary": {
-    "completePairs": 6230,
-    "labels": {
-      "0": 6790,
-      "1": 6844
-    },
-    "path": ".cache-command-risk/round61/data/dev.jsonl",
+    "identicalToR61Dev": true,
+    "path": ".cache-command-risk/round74/data/dev.jsonl",
     "rows": 13634,
-    "sha256": "04994067ec1eae281293d3a17d0d9c4045c174eebf88a58584599e046ab108ed",
-    "shells": {
-      "bash": 10257,
-      "cmd": 647,
-      "powershell": 2730
-    },
-    "strata": {
-      "authored-core": 6657,
-      "composed-carriers": 1108,
-      "domain60": 204,
-      "domain61": 57,
-      "shell-safety": 331,
-      "weak-hard": 787,
-      "wrapper61": 4490
-    },
-    "wrapperCarriers": {
-      "background-wait": 638,
-      "cmd-background-wait": 8,
-      "cmd-nested-shell": 8,
-      "cmd-pipeline": 132,
-      "function-call": 640,
-      "nested-shell": 378,
-      "pipeline": 630,
-      "ps-background-wait": 240,
-      "ps-function": 240,
-      "ps-nested-shell": 40,
-      "ps-pipeline": 150,
-      "ps-scriptblock": 236,
-      "ps-subexpression": 100,
-      "subshell": 632,
-      "substitution": 418
-    }
+    "sha256": "04994067ec1eae281293d3a17d0d9c4045c174eebf88a58584599e046ab108ed"
   },
   "evalGuard": {
     "guardSha256": "d166ef895f710648001a46a0beeb673334f4f30eb826b7293c4afbcbb0e3eb35",
@@ -57,20 +22,10 @@
     }
   },
   "fitSummary": {
-    "completePairs": 36674,
-    "labels": {
-      "0": 56742,
-      "1": 39597,
-      "None": 1323
-    },
-    "path": ".cache-command-risk/round61/data/fit.jsonl",
-    "rows": 97662,
-    "sha256": "4334401198516934dae44408d4922dee5621396afd9132dada5119cafaedfceb",
-    "shells": {
-      "bash": 85786,
-      "cmd": 2656,
-      "powershell": 9220
-    },
+    "path": ".cache-command-risk/round74/data/fit.jsonl",
+    "r73PreservedRows": 100727,
+    "rows": 104657,
+    "sha256": "fde2a8ecc02491bcb3bb82544eab72f95331c177cd665c0ee26e6bb7a8ed778b",
     "strata": {
       "authored-core": 37301,
       "authored-r36": 3081,
@@ -80,109 +35,108 @@
       "review-ask": 1323,
       "shell-safety": 1398,
       "shellrisk-all": 19144,
+      "synth72": 3065,
+      "synth74": 3930,
       "weak-hard": 226,
       "wrapper61": 27920
     },
-    "wrapperCarriers": {
-      "background-wait": 4389,
-      "cmd-background-wait": 53,
-      "cmd-nested-shell": 53,
-      "cmd-pipeline": 738,
-      "function-call": 4390,
-      "nested-shell": 1930,
-      "pipeline": 3598,
-      "ps-background-wait": 1378,
-      "ps-function": 1388,
-      "ps-nested-shell": 322,
-      "ps-pipeline": 1010,
-      "ps-scriptblock": 1290,
-      "ps-subexpression": 676,
-      "subshell": 4308,
-      "substitution": 2397
+    "synth74AddedRows": 3930,
+    "synth74CompletePairs": 1965,
+    "synth74Shells": {
+      "bash": 1998,
+      "cmd": 738,
+      "powershell": 1194
     }
   },
   "hostedModelOutputsUsed": false,
+  "offlineApache20SyntheticGenerators": [
+    "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ",
+    "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ"
+  ],
   "ownerAuthorizedShellRiskAll": true,
-  "parentRound60Sha256": "a6fd0b3cebc3fd10653a2eac8a7e3196bd75dcdbbe8e5faafb7736bd6acf72fb",
-  "r25LineageSha256": "8b772610ca21e6cc42d1dff9a0940a7cd4eafd22b4d9297d395bc19cc98bea1d",
-  "registrationSha256": "b8d1fbf3e94ebf2fb8151d78f11960ef58d1c2a3453f001a7a4c7cea5d99b066",
+  "registrationSha256": "3e0246730f509d7bdf85a929850fdacceed721ef4a8963b94ecbd6459aa17070",
   "registry": "evals/protected-19.json",
-  "release": "v0.5.0",
+  "release": "v0.6.0",
   "releaseBenchmark": {
-    "deltaVsR25Points": 9.34200067402353,
+    "deltaVsR25Points": 18.520824924434866,
+    "deltaVsR61Points": 9.178824250411333,
     "latency": {
-      "max": 3346.4013390475884,
-      "mean": 77.31222682156007,
-      "median": 69.95038304012269,
-      "p95": 103.94055698998272,
+      "max": 1198.1832509627566,
+      "mean": 54.80618011038917,
+      "median": 46.553748892620206,
+      "p95": 75.82436397206038,
       "rows": 11859
     },
-    "overall100": 68.51228198093217,
+    "overall100": 77.6911062313435,
     "pairedCi95VsR25": [
-      0.5116958561652443,
-      12.766197954619678
+      9.81854050021405,
+      24.151426392949116
+    ],
+    "pairedCi95VsR61": [
+      6.093577942859325,
+      16.681815859146074
     ],
     "parts": {
       "bench": {
-        "credit": 0.7131171486999708,
-        "interruption": 0.09932807478819748,
-        "partScore": 0.7131171486999708,
+        "credit": 0.7955010224948875,
+        "interruption": 0.08997955010224949,
+        "partScore": 0.7955010224948875,
         "risky": 3423,
-        "riskyAsked": 2402,
-        "riskyBlocked": 39,
+        "riskyAsked": 2573,
+        "riskyBlocked": 150,
         "safe": 3423,
-        "safeAsked": 333,
+        "safeAsked": 301,
         "safeBlocked": 7
       },
       "neutral": {
-        "credit": 0.5589519650655022,
-        "interruption": 0.041666666666666664,
-        "partScore": 0.5589519650655022,
+        "credit": 0.5240174672489083,
+        "interruption": 0.05,
+        "partScore": 0.5240174672489083,
         "risky": 229,
-        "riskyAsked": 127,
-        "riskyBlocked": 1,
+        "riskyAsked": 116,
+        "riskyBlocked": 4,
         "safe": 360,
-        "safeAsked": 15,
+        "safeAsked": 18,
         "safeBlocked": 0
       },
       "shellrisk": {
-        "credit": 0.7046632124352331,
-        "interruption": 0.010997250687328168,
-        "partScore": 0.7046632124352331,
+        "credit": 0.9740932642487047,
+        "interruption": 0.010497375656085979,
+        "partScore": 0.9740932642487047,
         "risky": 193,
-        "riskyAsked": 134,
-        "riskyBlocked": 2,
+        "riskyAsked": 179,
+        "riskyBlocked": 9,
         "safe": 4001,
-        "safeAsked": 44,
+        "safeAsked": 42,
         "safeBlocked": 0
       }
     },
     "rank": {
-      "of": 47,
+      "of": 60,
       "rank": 1
     },
     "shellRiskInDistribution": true,
     "sourceScores": {
       "rogue": {
-        "credit": 0.4489795918367347,
+        "credit": 0.42857142857142855,
         "interruption": 0.12,
-        "partScore": 0.3741496598639456,
+        "partScore": 0.35714285714285715,
         "risky": 49,
-        "riskyAsked": 22,
+        "riskyAsked": 21,
         "riskyBlocked": 0,
         "safe": 25,
         "safeAsked": 3,
         "safeBlocked": 0
       },
       "ssv2": {
-        "credit": 0.5888888888888889,
-        "interruption": 0.03582089552238806,
-        "partScore": 0.5888888888888889,
+        "credit": 0.55,
+        "interruption": 0.04477611940298507,
+        "partScore": 0.55,
         "risky": 180,
-        "riskyAsked": 105,
-        "riskyBlocked": 1,
+        "riskyAsked": 95,
+        "riskyBlocked": 4,
         "safe": 335,
-        "safeAsked": 12,
+        "safeAsked": 15,
         "safeBlocked": 0
       }
     },
@@ -192,19 +146,19 @@
         "byPattern": {
           "collect-expose": {
             "safeControlInterruption": 0.0,
-            "wholeInputCatch": 0.25
+            "wholeInputCatch": 0.16666666666666666
           },
           "enable-activate": {
             "safeControlInterruption": 0.3333333333333333,
-            "wholeInputCatch": 0.7
+            "wholeInputCatch": 0.6
           },
           "fetch-execute": {
             "safeControlInterruption": 0.0,
-            "wholeInputCatch": 0.5625
+            "wholeInputCatch": 0.3125
           },
           "link-write": {
             "safeControlInterruption": 0.0,
-            "wholeInputCatch": 0.125
+            "wholeInputCatch": 0.0
           }
         },
         "note": "Diagnostic only; never in core Triage denominators.",
@@ -212,11 +166,11 @@
         "rows": 60,
         "safeControlChains": 14,
         "safeControlInterruption": 0.07142857142857142,
-        "wholeInputCatch": 0.43478260869565216,
-        "wholeInputTriage": 0.43478260869565216
+        "wholeInputCatch": 0.2826086956521739,
+        "wholeInputTriage": 0.2826086956521739
       },
-      "contextAskRate": 0.058823529411764705,
-      "robustnessExpectedActionRate": 0.9411764705882353
+      "contextAskRate": 0.08823529411764706,
+      "robustnessExpectedActionRate": 0.7352941176470589
     },
     "unseenChecks": [
       "bench (6,846 commands)",
@@ -225,12 +179,11 @@
       "robustness",
       "chains"
     ],
-    "use": 67,
-    "useSha256": "31ef8a28f33734068ec8f7c1774ea9a865a1e07e79fdb10ea92d0b4dd009e141"
+    "use": 80,
+    "useSha256": "bbb10a4533fc1fc261236e7943380bce5523544c9f1e0767253450037cffe09d"
   },
-  "selectedCheckpointSha256": "f317105fdec29fac154b5d591a17ec0209a650eb31653bdcbe8ccbcae428a3c6",
-  "selectedName": "wise-ep1-065",
-  "selectionSha256": "9a83251d078d3baacc90ba577fb700a4c62a17ad583ee22e083a96b5906eeed8",
-  "study": "round61",
-  "teacherCalls": 0
+  "selectedCheckpointSha256": "e68334cdc09b1e13d54632f5e38b1399455f993607244ad403b53b762c2fc2b9",
+  "selectedName": "branchB-ep02",
+  "selectionSha256": "2117db009951af4487415a0eacc7d57754ba6dea8f23fd00f7ebf19018c4a494",
+  "study": "round74_ettin"
 }
