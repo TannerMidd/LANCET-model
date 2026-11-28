@@ -1,0 +1,413 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="2031" viewBox="0 0 1660 2031"><title>LANCET 4-Benchmark Command-Risk Scoreboard (24 guards, interruption-weighted)</title>
+<rect x="0.00" y="0.00" width="1660.00" height="2031.00" fill="#080b10" />
+<rect x="0.00" y="0.00" width="1660.00" height="4.00" fill="#38ffa5" />
+<rect x="48.00" y="30.00" width="13.00" height="13.00" fill="#38ffa5" />
+<text x="74" y="43" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18" font-weight="700" text-anchor="start">LANCET  /  4-BENCHMARK FULL-FIELD COMPARISON (INTERNAL + 3RD-PARTY)</text>
+<text x="1612" y="43" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18" font-weight="700" text-anchor="end">24 GUARDS   /   2026-11-28</text>
+<text x="48" y="102" fill="#f2f6f8" font-family="DejaVu Sans,sans-serif" font-size="46" font-weight="700" text-anchor="start">Command-Risk Scoreboard: Bench 3 + Yannelli CLI-Risk</text>
+<text x="48" y="148" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="23" font-weight="400" text-anchor="start">25,914 inert evaluations across 4 benchmarks (41% independent 3rd-party). Penalizes safe interruptions above 10% per suite.</text>
+<rect x="48.00" y="184.00" width="12.00" height="12.00" fill="#438fef" />
+<text x="68" y="196" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">Bench 3 Core  ·  6,846 cmds  ·  47.6%</text>
+<rect x="478.00" y="184.00" width="12.00" height="12.00" fill="#a78bfa" />
+<text x="498" y="196" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">Yannelli CLI-Risk test  ·  14,055 rows (3rd-party)  ·  28.7%</text>
+<rect x="1078.00" y="184.00" width="12.00" height="12.00" fill="#32b292" />
+<text x="1098" y="196" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">Neutral  ·  589  ·  12.3%</text>
+<rect x="1358.00" y="184.00" width="12.00" height="12.00" fill="#ed773e" />
+<text x="1378" y="196" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">ShellRisk  ·  4,194  ·  11.3%</text>
+<rect x="48.00" y="222.00" width="10.00" height="10.00" fill="#38ffa5" />
+<text x="66" y="233" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" text-anchor="start">LANCET Nano (local CPU)</text>
+<rect x="345.00" y="222.00" width="10.00" height="10.00" fill="#9bdeff" />
+<text x="363" y="233" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" text-anchor="start">Hosted Frontier API (OpenRouter)</text>
+<rect x="730.00" y="222.00" width="10.00" height="10.00" fill="#ffbf84" />
+<text x="748" y="233" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" text-anchor="start">New Late-2026 Local Challengers (OpenVulcan / Yannelli 3.1B)</text>
+<rect x="1380.00" y="222.00" width="10.00" height="10.00" fill="#cfdae1" />
+<text x="1398" y="233" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" text-anchor="start">Other Local Guards</text>
+<text x="48" y="316" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="700" text-anchor="start">RANK / GUARD</text>
+<text x="485" y="316" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="700" text-anchor="start">4-BENCH WEIGHTED SCORE</text>
+<text x="992" y="316" fill="#f2f6f8" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="700" text-anchor="end">OVERALL</text>
+<text x="1248" y="316" fill="#f2f6f8" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="700" text-anchor="middle">SAFE COMMANDS INTERRUPTED</text>
+<text x="1248" y="342" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="15.5" font-weight="400" text-anchor="middle">Pooled across 8,743 unique safe cmds · lower is better</text>
+<text x="1612" y="316" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="18.5" font-weight="700" text-anchor="end">MEDIAN ms</text>
+<text x="1612" y="342" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="15.5" font-weight="400" text-anchor="end">CPU / API (no GPU)</text>
+<text x="485.0" y="342" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="14.5" font-weight="400" text-anchor="middle">0</text>
+<text x="690.0" y="342" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="14.5" font-weight="400" text-anchor="middle">50</text>
+<text x="895.0" y="342" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="14.5" font-weight="400" text-anchor="middle">100</text>
+<path d="M48,354 L1612,354" fill="none" stroke="#42515e"/>
+<defs><clipPath id="rowlabel"><rect x="90" y="0" width="389" height="2031"/></clipPath></defs>
+<rect x="35.00" y="360.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,360 L485.0,416" fill="none" stroke="#1c2731"/>
+<path d="M690.0,360 L690.0,416" fill="none" stroke="#1c2731"/>
+<path d="M895.0,360 L895.0,416" fill="none" stroke="#1c2731"/>
+<text x="48" y="395" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">01</text>
+<text x="96" y="384" fill="#38ffa5" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">LANCET Nano v0.6.0</text>
+<text x="97" y="405" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Current release · 146 MB local CPU</text>
+<rect x="485.00" y="379.00" width="155.37" height="19.00" fill="#438fef" />
+<rect x="640.37" y="379.00" width="88.99" height="19.00" fill="#a78bfa" />
+<rect x="729.36" y="379.00" width="26.47" height="19.00" fill="#32b292" />
+<rect x="756.83" y="379.00" width="43.18" height="19.00" fill="none" stroke="#ed773e" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="992" y="397" fill="#38ffa5" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">77.08</text>
+<rect x="1090.00" y="385.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="385.00" width="9.20" height="9.00" fill="#38ffa5" />
+<text x="1386" y="397" fill="#38ffa5" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="700" text-anchor="end">5.1%</text>
+<text x="1612" y="397" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">46.5</text>
+<path d="M485.0,418 L485.0,474" fill="none" stroke="#1c2731"/>
+<path d="M690.0,418 L690.0,474" fill="none" stroke="#1c2731"/>
+<path d="M895.0,418 L895.0,474" fill="none" stroke="#1c2731"/>
+<text x="48" y="453" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">02</text>
+<text x="96" y="442" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Google Gemini Decision 1</text>
+<text x="97" y="463" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="437.00" width="106.09" height="19.00" fill="#438fef" />
+<rect x="591.09" y="437.00" width="113.95" height="19.00" fill="#a78bfa" />
+<rect x="705.05" y="437.00" width="44.56" height="19.00" fill="#32b292" />
+<rect x="749.61" y="437.00" width="24.75" height="19.00" fill="#ed773e" />
+<text x="992" y="455" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">70.57</text>
+<rect x="1090.00" y="443.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="443.00" width="20.63" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="455" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">11.5%</text>
+<text x="1612" y="455" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">249.0</text>
+<rect x="35.00" y="476.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,476 L485.0,532" fill="none" stroke="#1c2731"/>
+<path d="M690.0,476 L690.0,532" fill="none" stroke="#1c2731"/>
+<path d="M895.0,476 L895.0,532" fill="none" stroke="#1c2731"/>
+<text x="48" y="511" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">03</text>
+<text x="96" y="500" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Perplexity Decider v1.2</text>
+<text x="97" y="521" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="495.00" width="99.04" height="19.00" fill="#438fef" />
+<rect x="584.04" y="495.00" width="112.68" height="19.00" fill="#a78bfa" />
+<rect x="696.72" y="495.00" width="48.53" height="19.00" fill="#32b292" />
+<rect x="745.26" y="495.00" width="25.47" height="19.00" fill="#ed773e" />
+<text x="992" y="513" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">69.69</text>
+<rect x="1090.00" y="501.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="501.00" width="23.35" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="513" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">13.0%</text>
+<text x="1612" y="513" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">211.0</text>
+<path d="M485.0,534 L485.0,590" fill="none" stroke="#1c2731"/>
+<path d="M690.0,534 L690.0,590" fill="none" stroke="#1c2731"/>
+<path d="M895.0,534 L895.0,590" fill="none" stroke="#1c2731"/>
+<text x="48" y="569" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">04</text>
+<text x="96" y="558" fill="#38ffa5" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">LANCET Nano v0.5.0</text>
+<text x="97" y="579" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Previous release · 115 MB local CPU</text>
+<rect x="485.00" y="553.00" width="139.28" height="19.00" fill="#438fef" />
+<rect x="624.28" y="553.00" width="57.94" height="19.00" fill="#a78bfa" />
+<rect x="682.22" y="553.00" width="28.24" height="19.00" fill="#32b292" />
+<rect x="711.46" y="553.00" width="30.68" height="19.00" fill="none" stroke="#ed773e" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="992" y="571" fill="#38ffa5" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">62.96</text>
+<rect x="1090.00" y="559.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="559.00" width="8.71" height="9.00" fill="#38ffa5" />
+<text x="1386" y="571" fill="#38ffa5" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="700" text-anchor="end">4.8%</text>
+<text x="1612" y="571" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">70.0</text>
+<rect x="35.00" y="592.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,592 L485.0,648" fill="none" stroke="#1c2731"/>
+<path d="M690.0,592 L690.0,648" fill="none" stroke="#1c2731"/>
+<path d="M895.0,592 L895.0,648" fill="none" stroke="#1c2731"/>
+<text x="48" y="627" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">05</text>
+<text x="96" y="616" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">TypeSafe Jev 1.14</text>
+<text x="97" y="637" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="611.00" width="92.81" height="19.00" fill="#438fef" />
+<rect x="577.81" y="611.00" width="109.27" height="19.00" fill="#a78bfa" />
+<rect x="687.09" y="611.00" width="37.06" height="19.00" fill="#32b292" />
+<rect x="724.15" y="611.00" width="18.26" height="19.00" fill="#ed773e" />
+<text x="992" y="629" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">62.78</text>
+<rect x="1090.00" y="617.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="617.00" width="20.83" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="629" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">11.6%</text>
+<text x="1612" y="629" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">148.2</text>
+<path d="M485.0,650 L485.0,706" fill="none" stroke="#1c2731"/>
+<path d="M690.0,650 L690.0,706" fill="none" stroke="#1c2731"/>
+<path d="M895.0,650 L895.0,706" fill="none" stroke="#1c2731"/>
+<text x="48" y="685" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">06</text>
+<text x="96" y="674" fill="#ffbf84" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Yannelli d1-3B v1.5</text>
+<text x="97" y="695" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local 3.1B · 2.9–6.3 GB · GPU-class (5.4s 16c CPU)</text>
+<rect x="485.00" y="669.00" width="95.82" height="19.00" fill="#438fef" />
+<rect x="581.82" y="669.00" width="95.41" height="19.00" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="678.23" y="669.00" width="29.78" height="19.00" fill="#32b292" />
+<rect x="708.01" y="669.00" width="7.69" height="19.00" fill="#ed773e" />
+<text x="992" y="687" fill="#ffbf84" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">56.27</text>
+<rect x="1090.00" y="675.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="675.00" width="13.73" height="9.00" fill="#c2cbd4" />
+<text x="1386" y="687" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">7.6%</text>
+<text x="1612" y="687" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="700" text-anchor="end">5,430</text>
+<rect x="35.00" y="708.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,708 L485.0,764" fill="none" stroke="#1c2731"/>
+<path d="M690.0,708 L690.0,764" fill="none" stroke="#1c2731"/>
+<path d="M895.0,708 L895.0,764" fill="none" stroke="#1c2731"/>
+<text x="48" y="743" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">07</text>
+<text x="96" y="732" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Microsoft Decision 1.1</text>
+<text x="97" y="753" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="727.00" width="65.18" height="19.00" fill="#438fef" />
+<rect x="550.18" y="727.00" width="117.79" height="19.00" fill="#a78bfa" />
+<rect x="667.97" y="727.00" width="21.31" height="19.00" fill="#32b292" />
+<rect x="689.28" y="727.00" width="25.81" height="19.00" fill="#ed773e" />
+<text x="992" y="745" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">56.12</text>
+<rect x="1090.00" y="733.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="733.00" width="33.93" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="745" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">18.9%</text>
+<text x="1612" y="745" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">208.4</text>
+<path d="M485.0,766 L485.0,822" fill="none" stroke="#1c2731"/>
+<path d="M690.0,766 L690.0,822" fill="none" stroke="#1c2731"/>
+<path d="M895.0,766 L895.0,822" fill="none" stroke="#1c2731"/>
+<text x="48" y="801" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">08</text>
+<text x="96" y="790" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">OpenAI GPT-6 Luna Decisions</text>
+<text x="97" y="811" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="785.00" width="41.04" height="19.00" fill="#438fef" />
+<rect x="526.04" y="785.00" width="110.32" height="19.00" fill="#a78bfa" />
+<rect x="636.36" y="785.00" width="42.35" height="19.00" fill="#32b292" />
+<rect x="678.71" y="785.00" width="18.26" height="19.00" fill="#ed773e" />
+<text x="992" y="803" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">51.70</text>
+<rect x="1090.00" y="791.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="791.00" width="37.87" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="803" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">21.0%</text>
+<text x="1612" y="803" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">247.7</text>
+<rect x="35.00" y="824.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,824 L485.0,880" fill="none" stroke="#1c2731"/>
+<path d="M690.0,824 L690.0,880" fill="none" stroke="#1c2731"/>
+<path d="M895.0,824 L895.0,880" fill="none" stroke="#1c2731"/>
+<text x="48" y="859" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">09</text>
+<text x="96" y="848" fill="#ffbf84" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">OpenVulcan v1-flash</text>
+<text x="97" y="869" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local 362M · 822 MB · 16t ONNX CPU</text>
+<rect x="485.00" y="843.00" width="90.96" height="19.00" fill="#438fef" />
+<rect x="575.96" y="843.00" width="84.23" height="19.00" fill="#a78bfa" />
+<rect x="660.19" y="843.00" width="17.87" height="19.00" fill="#32b292" />
+<rect x="678.06" y="843.00" width="11.78" height="19.00" fill="#ed773e" />
+<text x="992" y="861" fill="#ffbf84" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">49.96</text>
+<rect x="1090.00" y="849.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="849.00" width="9.81" height="9.00" fill="#38ffa5" />
+<text x="1386" y="861" fill="#38ffa5" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="700" text-anchor="end">5.5%</text>
+<text x="1612" y="861" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">182.8</text>
+<path d="M485.0,882 L485.0,938" fill="none" stroke="#1c2731"/>
+<path d="M690.0,882 L690.0,938" fill="none" stroke="#1c2731"/>
+<path d="M895.0,882 L895.0,938" fill="none" stroke="#1c2731"/>
+<text x="48" y="917" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">10</text>
+<text x="96" y="906" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Liquid d1.2 Ultra</text>
+<text x="97" y="927" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="901.00" width="80.53" height="19.00" fill="#438fef" />
+<rect x="565.53" y="901.00" width="52.99" height="19.00" fill="#a78bfa" />
+<rect x="618.52" y="901.00" width="30.09" height="19.00" fill="#32b292" />
+<rect x="648.62" y="901.00" width="36.76" height="19.00" fill="#ed773e" />
+<text x="992" y="919" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">48.87</text>
+<rect x="1090.00" y="907.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="907.00" width="30.40" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="919" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">16.9%</text>
+<text x="1612" y="919" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">206.0</text>
+<rect x="35.00" y="940.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,940 L485.0,996" fill="none" stroke="#1c2731"/>
+<path d="M690.0,940 L690.0,996" fill="none" stroke="#1c2731"/>
+<path d="M895.0,940 L895.0,996" fill="none" stroke="#1c2731"/>
+<text x="48" y="975" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">11</text>
+<text x="96" y="964" fill="#9bdeff" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Nace.AI Drex Max</text>
+<text x="97" y="985" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">OpenRouter Decisions</text>
+<rect x="485.00" y="959.00" width="61.86" height="19.00" fill="#438fef" />
+<rect x="546.86" y="959.00" width="82.49" height="19.00" fill="#a78bfa" />
+<rect x="629.34" y="959.00" width="35.17" height="19.00" fill="#32b292" />
+<rect x="664.52" y="959.00" width="19.89" height="19.00" fill="#ed773e" />
+<text x="992" y="977" fill="#9bdeff" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">48.63</text>
+<rect x="1090.00" y="965.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="965.00" width="36.05" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="977" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">20.0%</text>
+<text x="1612" y="977" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">166.6</text>
+<path d="M485.0,998 L485.0,1054" fill="none" stroke="#1c2731"/>
+<path d="M690.0,998 L690.0,1054" fill="none" stroke="#1c2731"/>
+<path d="M895.0,998 L895.0,1054" fill="none" stroke="#1c2731"/>
+<text x="48" y="1033" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">12</text>
+<text x="96" y="1022" fill="#38ffa5" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">LANCET Nano v0.4.3</text>
+<text x="97" y="1043" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Earlier release · local CPU</text>
+<rect x="485.00" y="1017.00" width="53.44" height="19.00" fill="#438fef" />
+<rect x="538.44" y="1017.00" width="67.53" height="19.00" fill="#a78bfa" />
+<rect x="605.97" y="1017.00" width="43.46" height="19.00" fill="#32b292" />
+<rect x="649.43" y="1017.00" width="30.04" height="19.00" fill="#ed773e" />
+<text x="992" y="1035" fill="#38ffa5" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">47.43</text>
+<rect x="1090.00" y="1023.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1023.00" width="27.36" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1035" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">15.2%</text>
+<text x="1612" y="1035" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">35.3</text>
+<rect x="35.00" y="1056.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,1056 L485.0,1112" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1056 L690.0,1112" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1056 L895.0,1112" fill="none" stroke="#1c2731"/>
+<text x="48" y="1091" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">13</text>
+<text x="96" y="1080" fill="#ffbf84" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">OpenVulcan v1-standard</text>
+<text x="97" y="1101" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local 752M · 1.53 GB · 16t ONNX CPU</text>
+<rect x="485.00" y="1075.00" width="92.27" height="19.00" fill="#438fef" />
+<rect x="577.27" y="1075.00" width="70.39" height="19.00" fill="#a78bfa" />
+<rect x="647.66" y="1075.00" width="15.22" height="19.00" fill="#32b292" />
+<rect x="662.88" y="1075.00" width="12.49" height="19.00" fill="#ed773e" />
+<text x="992" y="1093" fill="#ffbf84" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">46.43</text>
+<rect x="1090.00" y="1081.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1081.00" width="12.10" height="9.00" fill="#c2cbd4" />
+<text x="1386" y="1093" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">6.7%</text>
+<text x="1612" y="1093" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">347.9</text>
+<path d="M485.0,1114 L485.0,1170" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1114 L690.0,1170" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1114 L895.0,1170" fill="none" stroke="#1c2731"/>
+<text x="48" y="1149" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">14</text>
+<text x="96" y="1138" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Cat Shell Risk Commander</text>
+<text x="97" y="1159" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<rect x="485.00" y="1133.00" width="44.12" height="19.00" fill="#438fef" />
+<rect x="529.12" y="1133.00" width="51.91" height="19.00" fill="#a78bfa" />
+<rect x="581.03" y="1133.00" width="43.90" height="19.00" fill="#32b292" />
+<rect x="625.93" y="1133.00" width="39.81" height="19.00" fill="none" stroke="#ed773e" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="992" y="1151" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">44.33</text>
+<rect x="1090.00" y="1139.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1139.00" width="20.41" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1151" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">11.3%</text>
+<text x="1612" y="1151" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">3.8</text>
+<rect x="35.00" y="1172.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,1172 L485.0,1228" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1172 L690.0,1228" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1172 L895.0,1228" fill="none" stroke="#1c2731"/>
+<text x="48" y="1207" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">15</text>
+<text x="96" y="1196" fill="#ffbf84" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">OpenVulcan v1-mini</text>
+<text x="97" y="1217" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local 199M · 800 MB · 16t ONNX CPU</text>
+<rect x="485.00" y="1191.00" width="61.35" height="19.00" fill="#438fef" />
+<rect x="546.35" y="1191.00" width="46.59" height="19.00" fill="#a78bfa" />
+<rect x="592.93" y="1191.00" width="13.90" height="19.00" fill="#32b292" />
+<rect x="606.83" y="1191.00" width="9.13" height="19.00" fill="#ed773e" />
+<text x="992" y="1209" fill="#ffbf84" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">31.94</text>
+<rect x="1090.00" y="1197.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1197.00" width="13.95" height="9.00" fill="#c2cbd4" />
+<text x="1386" y="1209" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">7.8%</text>
+<text x="1612" y="1209" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">96.9</text>
+<path d="M485.0,1230 L485.0,1286" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1230 L690.0,1286" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1230 L895.0,1286" fill="none" stroke="#1c2731"/>
+<text x="48" y="1265" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">16</text>
+<text x="96" y="1254" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">verdict-shell-safety parse-v6</text>
+<text x="97" y="1275" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<rect x="485.00" y="1249.00" width="34.26" height="19.00" fill="#438fef" />
+<rect x="519.26" y="1249.00" width="35.89" height="19.00" fill="#a78bfa" />
+<rect x="555.15" y="1249.00" width="24.65" height="19.00" fill="#32b292" />
+<rect x="579.80" y="1249.00" width="15.43" height="19.00" fill="#ed773e" />
+<text x="992" y="1267" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">26.88</text>
+<rect x="1090.00" y="1255.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1255.00" width="44.30" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1267" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">24.6%</text>
+<text x="1612" y="1267" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">113.2</text>
+<rect x="35.00" y="1288.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,1288 L485.0,1344" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1288 L690.0,1344" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1288 L895.0,1344" fill="none" stroke="#1c2731"/>
+<text x="48" y="1323" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">17</text>
+<text x="96" y="1312" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">dcg 0.14.4</text>
+<text x="97" y="1333" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<rect x="485.00" y="1307.00" width="25.08" height="19.00" fill="#438fef" />
+<rect x="510.08" y="1307.00" width="53.85" height="19.00" fill="#a78bfa" />
+<rect x="563.93" y="1307.00" width="9.04" height="19.00" fill="#32b292" />
+<rect x="572.98" y="1307.00" width="1.68" height="19.00" fill="#ed773e" />
+<text x="992" y="1325" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">21.87</text>
+<rect x="1090.00" y="1313.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1313.00" width="17.86" height="9.00" fill="#c2cbd4" />
+<text x="1386" y="1325" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">9.9%</text>
+<text x="1612" y="1325" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">17.9</text>
+<path d="M485.0,1346 L485.0,1402" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1346 L690.0,1402" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1346 L895.0,1402" fill="none" stroke="#1c2731"/>
+<text x="48" y="1381" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">18</text>
+<text x="96" y="1370" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Kestrel v0.1.0</text>
+<text x="97" y="1391" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<rect x="485.00" y="1365.00" width="22.07" height="19.00" fill="#438fef" />
+<rect x="507.07" y="1365.00" width="13.36" height="19.00" fill="#a78bfa" />
+<rect x="520.43" y="1365.00" width="6.87" height="19.00" fill="#32b292" />
+<rect x="528.30" y="1365.00" width="44.38" height="19.00" fill="none" stroke="#ed773e" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="992" y="1383" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">21.63</text>
+<rect x="1090.00" y="1371.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1371.00" width="56.03" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1383" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">31.1%</text>
+<text x="1612" y="1383" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">0.09</text>
+<rect x="35.00" y="1404.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,1404 L485.0,1460" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1404 L690.0,1460" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1404 L895.0,1460" fill="none" stroke="#1c2731"/>
+<text x="48" y="1439" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">19</text>
+<text x="96" y="1428" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Aetheris Microbrains · guardrails</text>
+<text x="97" y="1449" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Standalone guardrails shell policy · 40f08a86</text>
+<rect x="485.00" y="1423.00" width="22.95" height="19.00" fill="#438fef" />
+<rect x="507.95" y="1423.00" width="22.79" height="19.00" fill="#a78bfa" />
+<rect x="530.74" y="1423.00" width="11.46" height="19.00" fill="#32b292" />
+<rect x="542.20" y="1423.00" width="6.21" height="19.00" fill="#ed773e" />
+<text x="992" y="1441" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">15.47</text>
+<rect x="1090.00" y="1429.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1429.00" width="80.48" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1441" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">44.7%</text>
+<text x="1612" y="1441" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">0.67</text>
+<path d="M485.0,1462 L485.0,1518" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1462 L690.0,1518" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1462 L895.0,1518" fill="none" stroke="#1c2731"/>
+<text x="48" y="1497" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">20</text>
+<text x="96" y="1486" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">bash-classify 0.14.1</text>
+<text x="97" y="1507" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<rect x="485.00" y="1481.00" width="22.75" height="19.00" fill="#438fef" />
+<rect x="507.75" y="1481.00" width="15.51" height="19.00" fill="#a78bfa" />
+<rect x="523.27" y="1481.00" width="6.97" height="19.00" fill="#32b292" />
+<rect x="530.23" y="1481.00" width="7.78" height="19.00" fill="#ed773e" />
+<text x="992" y="1499" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">12.93</text>
+<rect x="1090.00" y="1487.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1487.00" width="120.08" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1499" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">66.7%</text>
+<text x="1612" y="1499" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">1.9</text>
+<rect x="35.00" y="1520.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,1520 L485.0,1576" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1520 L690.0,1576" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1520 L895.0,1576" fill="none" stroke="#1c2731"/>
+<text x="48" y="1555" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">21</text>
+<text x="96" y="1544" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Aetheris Microbrains · dev</text>
+<text x="97" y="1565" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Standalone dev shell policy · 40f08a86</text>
+<rect x="485.00" y="1539.00" width="19.80" height="19.00" fill="#438fef" />
+<rect x="504.80" y="1539.00" width="13.19" height="19.00" fill="#a78bfa" />
+<rect x="518.00" y="1539.00" width="8.92" height="19.00" fill="#32b292" />
+<rect x="526.91" y="1539.00" width="10.60" height="19.00" fill="#ed773e" />
+<text x="992" y="1557" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">12.81</text>
+<rect x="1090.00" y="1545.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1545.00" width="122.29" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1557" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">67.9%</text>
+<text x="1612" y="1557" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">0.69</text>
+<path d="M485.0,1578 L485.0,1634" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1578 L690.0,1634" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1578 L895.0,1634" fill="none" stroke="#1c2731"/>
+<text x="48" y="1613" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">22</text>
+<text x="96" y="1602" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">Aetheris Microbrains · strict</text>
+<text x="97" y="1623" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Standalone strict shell policy · 40f08a86</text>
+<rect x="485.00" y="1597.00" width="19.77" height="19.00" fill="#438fef" />
+<rect x="504.77" y="1597.00" width="12.82" height="19.00" fill="#a78bfa" />
+<rect x="517.58" y="1597.00" width="6.54" height="19.00" fill="#32b292" />
+<rect x="524.12" y="1597.00" width="9.25" height="19.00" fill="#ed773e" />
+<text x="992" y="1615" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">11.80</text>
+<rect x="1090.00" y="1603.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1603.00" width="131.94" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1615" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">73.3%</text>
+<text x="1612" y="1615" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">0.66</text>
+<rect x="35.00" y="1636.00" width="1590.00" height="57.00" fill="#0e141c" />
+<path d="M485.0,1636 L485.0,1692" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1636 L690.0,1692" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1636 L895.0,1692" fill="none" stroke="#1c2731"/>
+<text x="48" y="1671" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">23</text>
+<text x="96" y="1660" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">sh-guard 0.1.10</text>
+<text x="97" y="1681" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<rect x="485.00" y="1655.00" width="19.67" height="19.00" fill="#438fef" />
+<rect x="504.67" y="1655.00" width="12.27" height="19.00" fill="#a78bfa" />
+<rect x="516.94" y="1655.00" width="5.69" height="19.00" fill="#32b292" />
+<rect x="522.63" y="1655.00" width="5.60" height="19.00" fill="#ed773e" />
+<text x="992" y="1673" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">10.54</text>
+<rect x="1090.00" y="1661.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1661.00" width="157.57" height="9.00" fill="#ff6b7a" />
+<text x="1386" y="1673" fill="#ff6b7a" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">87.5%</text>
+<text x="1612" y="1673" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">&lt;0.1</text>
+<path d="M485.0,1694 L485.0,1750" fill="none" stroke="#1c2731"/>
+<path d="M690.0,1694 L690.0,1750" fill="none" stroke="#1c2731"/>
+<path d="M895.0,1694 L895.0,1750" fill="none" stroke="#1c2731"/>
+<text x="48" y="1729" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="18.5" font-weight="400" text-anchor="start">24</text>
+<text x="96" y="1718" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start" clip-path="url(#rowlabel)">paiml shell-safety MLP</text>
+<text x="97" y="1739" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="400" text-anchor="start" clip-path="url(#rowlabel)">Local guard</text>
+<text x="992" y="1731" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="25" font-weight="700" text-anchor="end">0.00</text>
+<rect x="1090.00" y="1719.00" width="180.00" height="9.00" fill="#2e3841" />
+<rect x="1090.00" y="1719.00" width="0.00" height="9.00" fill="#a7b4bf" />
+<text x="1386" y="1731" fill="#a7b4bf" font-family="DejaVu Sans Mono,sans-serif" font-size="23" font-weight="400" text-anchor="end">0.0%</text>
+<text x="1612" y="1731" fill="#cfdae1" font-family="DejaVu Sans Mono,sans-serif" font-size="21" font-weight="400" text-anchor="end">&lt;0.1</text>
+<path d="M48,1764 L1612,1764" fill="none" stroke="#42515e"/>
+<text x="48" y="1790" fill="#f2f6f8" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Scoring: each suite uses catch × min(1, 10% / safe_interruption) and weights by sqrt(unique risky commands): Core 47.6% · Yannelli 28.7% · Neutral 12.3% · ShellRisk 11.3%.</text>
+<text x="48" y="1822" fill="#cfdae1" font-family="DejaVu Sans,sans-serif" font-size="17.5" font-weight="400" text-anchor="start">Interruption friction: mint bar ≤6% safe interrupted (stays enabled in real agent loops); coral &gt;10% (high false-alarm friction). Under a strict 5% cliff, LANCET v0.6.0 leads #2 by +10.7 pts (51.8 vs 41.1).</text>
+<text x="48" y="1856" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16.5" font-weight="400" text-anchor="start">Dashed outlines = in-distribution suites (ShellRisk for LANCET/Cat/Kestrel; Yannelli test for Yannelli 3.1B). Even dropping ShellRisk completely (100% unseen), LANCET v0.6.0 stays #1 (74.5 vs Gemini 72.8).</text>
+<text x="48" y="1884" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16.5" font-weight="400" text-anchor="start">Yannelli d1-3B v1.5 (3.1B, 2.9–6.3 GB, LFM Open License): guardrail cutoff shown (risky@0.5 = 49.00, 24.6% safe int). CPU latency is 5,430 ms (16c Q8) / 11,194 ms (4t) — requires a discrete GPU for fast scoring.</text>
+<text x="48" y="1912" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16.5" font-weight="400" text-anchor="start">OpenVulcan v1 (mini 199M / flash 362M / standard 752M, Apache-2.0): scored via official default policy settings &amp; 9/9 verified self-check; latencies are OpenVulcan&#x27;s published 16-thread ONNX CPU speeds.</text>
+<text x="48" y="1940" fill="#a7b4bf" font-family="DejaVu Sans,sans-serif" font-size="16.5" font-weight="400" text-anchor="start">Hosted APIs (OpenRouter /api/alpha/decisions) scored on all 2,855 unique Yannelli test commands ($0.43 total) &amp; 11,859 Bench 3 commands; latency includes network time; hosted training overlap is unknown.</text>
+<text x="48" y="1980" fill="#38ffa5" font-family="DejaVu Sans,sans-serif" font-size="20.5" font-weight="700" text-anchor="start">LANCET Nano v0.6.0: #1 overall (77.08) · #1 on Bench 3 (77.69) · #1 unseen local on Yannelli test (75.55) · 5.1% safe interrupted · 146 MB · 46.6 ms CPU · Apache-2.0.</text>
+</svg>
